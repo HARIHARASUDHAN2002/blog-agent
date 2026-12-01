@@ -1975,10 +1975,23 @@
         "open-source"
       ],
       "published_at": "2026-11-30T21:29:37.575867+00:00"
+    },
+    {
+      "title": "I Built an LLM Where Gemini Wrote the Weights as Code",
+      "url": "https://ai-incomelab-daily.blogspot.com/2026/11/i-built-llm-where-gemini-wrote-weights.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "weights",
+        "built",
+        "wrote"
+      ],
+      "published_at": "2026-12-01T04:49:29.566925+00:00"
     }
   ],
   "stats": {
-    "total": 162,
-    "last_run": "2026-11-30T21:29:37.575882+00:00"
+    "total": 163,
+    "last_run": "2026-12-01T04:49:29.566937+00:00"
   }
 }
