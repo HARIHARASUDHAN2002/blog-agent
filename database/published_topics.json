@@ -1988,10 +1988,21 @@
         "wrote"
       ],
       "published_at": "2026-12-01T04:49:29.566925+00:00"
+    },
+    {
+      "title": "The Cryptopocalypse: Preparing Your Tech for the Quantum Shift",
+      "url": "https://ai-incomelab-daily.blogspot.com/2026/12/the-cryptopocalypse-preparing-your-tech.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "cryptopocalypse"
+      ],
+      "published_at": "2026-12-02T05:52:14.118379+00:00"
     }
   ],
   "stats": {
-    "total": 163,
-    "last_run": "2026-12-01T04:49:29.566937+00:00"
+    "total": 164,
+    "last_run": "2026-12-02T05:52:14.118395+00:00"
   }
 }
