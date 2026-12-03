@@ -1999,10 +1999,23 @@
         "cryptopocalypse"
       ],
       "published_at": "2026-12-02T05:52:14.118379+00:00"
+    },
+    {
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "url": "https://ai-incomelab-daily.blogspot.com/2026/12/nsa-advises-immediate-transition-to.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "advises",
+        "transition",
+        "post-quantum"
+      ],
+      "published_at": "2026-12-03T02:20:39.944727+00:00"
     }
   ],
   "stats": {
-    "total": 164,
-    "last_run": "2026-12-02T05:52:14.118395+00:00"
+    "total": 165,
+    "last_run": "2026-12-03T02:20:39.944740+00:00"
   }
 }
