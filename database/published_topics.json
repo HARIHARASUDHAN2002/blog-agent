@@ -2038,10 +2038,23 @@
         "attack"
       ],
       "published_at": "2026-12-04T22:04:19.807389+00:00"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI: The New Tech Risk",
+      "url": "https://ai-incomelab-daily.blogspot.com/2026/12/intellectual-debt-after-generative-ai.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "generative",
+        "intellectual",
+        "after"
+      ],
+      "published_at": "2026-12-05T11:57:11.585769+00:00"
     }
   ],
   "stats": {
-    "total": 167,
-    "last_run": "2026-12-04T22:04:19.807404+00:00"
+    "total": 168,
+    "last_run": "2026-12-05T11:57:11.585786+00:00"
   }
 }
