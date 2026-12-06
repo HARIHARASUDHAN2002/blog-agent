@@ -2077,10 +2077,23 @@
         "agent"
       ],
       "published_at": "2026-12-06T17:16:28.873195+00:00"
+    },
+    {
+      "title": "Making Open-Source Models Reliable Research Tools for Mathematicians",
+      "url": "https://ai-incomelab-daily.blogspot.com/2026/12/making-open-source-models-reliable.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "making",
+        "research",
+        "mathematicians"
+      ],
+      "published_at": "2026-12-06T21:57:13.210578+00:00"
     }
   ],
   "stats": {
-    "total": 170,
-    "last_run": "2026-12-06T17:16:28.873209+00:00"
+    "total": 171,
+    "last_run": "2026-12-06T21:57:13.210592+00:00"
   }
 }
