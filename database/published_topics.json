@@ -2263,10 +2263,22 @@
         "running"
       ],
       "published_at": "2026-12-15T05:19:33.059692+00:00"
+    },
+    {
+      "title": "Ask HN: Why Tech Workers Fear They Are Getting Dumber",
+      "url": "https://ai-incomelab-daily.blogspot.com/2026/12/ask-hn-why-tech-workers-fear-they-are.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "getting",
+        "dumber"
+      ],
+      "published_at": "2026-12-15T23:06:21.796326+00:00"
     }
   ],
   "stats": {
-    "total": 185,
-    "last_run": "2026-12-15T05:19:33.059709+00:00"
+    "total": 186,
+    "last_run": "2026-12-15T23:06:21.796346+00:00"
   }
 }
