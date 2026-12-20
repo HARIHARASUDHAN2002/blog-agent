@@ -2413,10 +2413,23 @@
         "refuses"
       ],
       "published_at": "2026-12-20T14:39:15.608773+00:00"
+    },
+    {
+      "title": "Block Anthropic Traffic From Websites: Why Publishers Act",
+      "url": "https://ai-incomelab-daily.blogspot.com/2026/12/block-anthropic-traffic-from-websites.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "websites",
+        "anthropic",
+        "traffic"
+      ],
+      "published_at": "2026-12-20T18:31:44.228457+00:00"
     }
   ],
   "stats": {
-    "total": 197,
-    "last_run": "2026-12-20T14:39:15.608790+00:00"
+    "total": 198,
+    "last_run": "2026-12-20T18:31:44.228473+00:00"
   }
 }
