@@ -2551,10 +2551,23 @@
         "electricity,"
       ],
       "published_at": "2026-12-30T10:49:36.070041+00:00"
+    },
+    {
+      "title": "Is Full Disk Access for Coding Tests the New Normal?",
+      "url": "https://ai-incomelab-daily.blogspot.com/2026/12/is-full-disk-access-for-coding-tests.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "coding",
+        "normal",
+        "access"
+      ],
+      "published_at": "2026-12-30T20:48:58.862822+00:00"
     }
   ],
   "stats": {
-    "total": 208,
-    "last_run": "2026-12-30T10:49:36.070060+00:00"
+    "total": 209,
+    "last_run": "2026-12-30T20:48:58.862839+00:00"
   }
 }
