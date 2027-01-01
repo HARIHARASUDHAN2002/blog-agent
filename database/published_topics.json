@@ -2577,10 +2577,23 @@
         "aggressively"
       ],
       "published_at": "2027-01-01T11:06:00.013834+00:00"
+    },
+    {
+      "title": "Codex Desktop Sends Raw Git Diffs to Analytics: Tech Alert",
+      "url": "https://ai-incomelab-daily.blogspot.com/2027/01/codex-desktop-sends-raw-git-diffs-to.html",
+      "niche": "tech_innovation",
+      "keywords": [
+        "technology",
+        "tech trends",
+        "diffs",
+        "analytics",
+        "sends"
+      ],
+      "published_at": "2027-01-01T16:51:02.190974+00:00"
     }
   ],
   "stats": {
-    "total": 210,
-    "last_run": "2027-01-01T11:06:00.013850+00:00"
+    "total": 211,
+    "last_run": "2027-01-01T16:51:02.190989+00:00"
   }
 }
